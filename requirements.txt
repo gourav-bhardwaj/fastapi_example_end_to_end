@@ -1,0 +1,7 @@
+fastapi
+python-dotenv
+pymongo[srv]
+httpx
+authlib
+uvicorn
+itsdangerous

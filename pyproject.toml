@@ -1,0 +1,15 @@
+[project]
+name = "fastapi-example-end-to-end"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "authlib>=1.7.2",
+    "fastapi>=0.139.2",
+    "httpx>=0.28.1",
+    "itsdangerous>=2.2.0",
+    "pymongo[srv]>=4.17.0",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.51.0",
+]
